@@ -1,0 +1,301 @@
+candidate_id,job_id,candidate_skills,required_skills,preferred_skills,candidate_experience,relevance
+C058,J001,"Machine Learning, Python, NumPy, Excel","Python, python , Node.js","SQL, Pandas",1,0
+C013,J001,"Python, Excel, NumPy, Machine Learning","Python, python , Node.js","SQL, Pandas",4,0
+C141,J001,"FastAPI, Pandas, Node.js, NodeJS","Python, python , Node.js","SQL, Pandas",5,0
+C126,J001,"python , FastAPI, Excel, SQL, Pandas","Python, python , Node.js","SQL, Pandas",0,0
+C115,J001,"Python, FastAPI","Python, python , Node.js","SQL, Pandas",2,0
+C072,J002,"FastAPI, Python, Pandas, Scikit-learn, Excel","Machine Learning, Python, Node.js","Python, Scikit-learn",4,0
+C053,J002,"Pandas, Scikit-learn, Excel, Machine Learning","Machine Learning, Python, Node.js","Python, Scikit-learn",1,0
+C280,J002,"Machine Learning, FastAPI","Machine Learning, Python, Node.js","Python, Scikit-learn",3,0
+C045,J002,"Scikit-learn, NumPy, Python","Machine Learning, Python, Node.js","Python, Scikit-learn",0,0
+C217,J002,"NumPy, Machine Learning, python , Node.js, Scikit-learn","Machine Learning, Python, Node.js","Python, Scikit-learn",1,0
+C017,J003,"FastAPI, NodeJS, python ","Machine Learning, FastAPI, Pandas","python , Node.js",0,0
+C016,J003,"NumPy, Scikit-learn, Node.js, Power BI","Machine Learning, FastAPI, Pandas","python , Node.js",3,0
+C048,J003,"Python, NodeJS","Machine Learning, FastAPI, Pandas","python , Node.js",0,0
+C112,J003,"Excel, NodeJS, Pandas","Machine Learning, FastAPI, Pandas","python , Node.js",6,0
+C120,J003,"FastAPI, Node.js, NodeJS","Machine Learning, FastAPI, Pandas","python , Node.js",5,0
+C259,J004,"NumPy, NodeJS, SQL, Scikit-learn, python ","FastAPI, Pandas, Scikit-learn","Power BI, Scikit-learn",5,0
+C014,J004,"Excel, Scikit-learn","FastAPI, Pandas, Scikit-learn","Power BI, Scikit-learn",3,0
+C288,J004,"Scikit-learn, NumPy, SQL","FastAPI, Pandas, Scikit-learn","Power BI, Scikit-learn",0,0
+C102,J004,"NumPy, FastAPI, Pandas","FastAPI, Pandas, Scikit-learn","Power BI, Scikit-learn",6,0
+C280,J004,"Machine Learning, FastAPI","FastAPI, Pandas, Scikit-learn","Power BI, Scikit-learn",3,0
+C215,J005,"Scikit-learn, Node.js, NumPy, Power BI","python , Node.js, Machine Learning","Machine Learning, FastAPI",4,0
+C113,J005,"Excel, Pandas","python , Node.js, Machine Learning","Machine Learning, FastAPI",1,0
+C230,J005,"python , Machine Learning, NumPy, FastAPI","python , Node.js, Machine Learning","Machine Learning, FastAPI",4,0
+C143,J005,"Machine Learning, FastAPI, Pandas, Python, Scikit-learn","python , Node.js, Machine Learning","Machine Learning, FastAPI",2,0
+C004,J005,"FastAPI, Excel","python , Node.js, Machine Learning","Machine Learning, FastAPI",6,0
+C082,J006,"Excel, Pandas, Machine Learning, Scikit-learn","Excel, Scikit-learn, FastAPI","Node.js, FastAPI",6,0
+C217,J006,"NumPy, Machine Learning, python , Node.js, Scikit-learn","Excel, Scikit-learn, FastAPI","Node.js, FastAPI",1,0
+C175,J006,"SQL, Python","Excel, Scikit-learn, FastAPI","Node.js, FastAPI",0,0
+C143,J006,"Machine Learning, FastAPI, Pandas, Python, Scikit-learn","Excel, Scikit-learn, FastAPI","Node.js, FastAPI",2,0
+C080,J006,"NumPy, NodeJS, Power BI","Excel, Scikit-learn, FastAPI","Node.js, FastAPI",2,0
+C111,J007,"Excel, python , NumPy, Machine Learning","Python, SQL, Machine Learning","NodeJS, FastAPI",0,0
+C173,J007,"NodeJS, Python, Scikit-learn","Python, SQL, Machine Learning","NodeJS, FastAPI",6,0
+C053,J007,"Pandas, Scikit-learn, Excel, Machine Learning","Python, SQL, Machine Learning","NodeJS, FastAPI",1,0
+C048,J007,"Python, NodeJS","Python, SQL, Machine Learning","NodeJS, FastAPI",0,0
+C195,J007,"SQL, Power BI, NodeJS, python ","Python, SQL, Machine Learning","NodeJS, FastAPI",0,0
+C050,J008,"Machine Learning, Pandas, SQL","Scikit-learn, FastAPI, SQL","Machine Learning, Scikit-learn",5,0
+C184,J008,"SQL, python , Python, NumPy","Scikit-learn, FastAPI, SQL","Machine Learning, Scikit-learn",0,0
+C177,J008,"Power BI, FastAPI, Node.js, SQL","Scikit-learn, FastAPI, SQL","Machine Learning, Scikit-learn",4,0
+C136,J008,"Node.js, Python, Excel, FastAPI, Machine Learning","Scikit-learn, FastAPI, SQL","Machine Learning, Scikit-learn",5,0
+C023,J008,"NodeJS, Python, python , Machine Learning","Scikit-learn, FastAPI, SQL","Machine Learning, Scikit-learn",2,0
+C236,J009,"python , FastAPI, Power BI, Scikit-learn","Node.js, Scikit-learn, Pandas","Scikit-learn, Machine Learning",0,0
+C275,J009,"Scikit-learn, Pandas, NodeJS","Node.js, Scikit-learn, Pandas","Scikit-learn, Machine Learning",1,0
+C064,J009,"python , Pandas, Machine Learning, FastAPI","Node.js, Scikit-learn, Pandas","Scikit-learn, Machine Learning",4,0
+C194,J009,"Node.js, NumPy, python , Machine Learning, Power BI","Node.js, Scikit-learn, Pandas","Scikit-learn, Machine Learning",3,0
+C041,J009,"Excel, Python, Scikit-learn, FastAPI","Node.js, Scikit-learn, Pandas","Scikit-learn, Machine Learning",0,0
+C283,J010,"NodeJS, Power BI, FastAPI, Machine Learning, SQL","FastAPI, NodeJS, Scikit-learn","Pandas, NodeJS",6,0
+C151,J010,"Machine Learning, Power BI","FastAPI, NodeJS, Scikit-learn","Pandas, NodeJS",6,0
+C186,J010,"SQL, Node.js","FastAPI, NodeJS, Scikit-learn","Pandas, NodeJS",6,0
+C296,J010,"python , Python, Pandas","FastAPI, NodeJS, Scikit-learn","Pandas, NodeJS",4,0
+C099,J010,"Machine Learning, FastAPI","FastAPI, NodeJS, Scikit-learn","Pandas, NodeJS",4,0
+C036,J011,"Node.js, SQL, Pandas","Machine Learning, Power BI, python ","Node.js, Scikit-learn",5,0
+C024,J011,"Excel, Scikit-learn","Machine Learning, Power BI, python ","Node.js, Scikit-learn",0,0
+C117,J011,"SQL, Python, Pandas, NodeJS","Machine Learning, Power BI, python ","Node.js, Scikit-learn",0,0
+C149,J011,"NumPy, SQL","Machine Learning, Power BI, python ","Node.js, Scikit-learn",4,0
+C041,J011,"Excel, Python, Scikit-learn, FastAPI","Machine Learning, Power BI, python ","Node.js, Scikit-learn",0,0
+C120,J012,"FastAPI, Node.js, NodeJS","NumPy, Power BI, Python","Scikit-learn, NodeJS",5,0
+C052,J012,"Pandas, python , Power BI","NumPy, Power BI, Python","Scikit-learn, NodeJS",6,0
+C195,J012,"SQL, Power BI, NodeJS, python ","NumPy, Power BI, Python","Scikit-learn, NodeJS",0,0
+C143,J012,"Machine Learning, FastAPI, Pandas, Python, Scikit-learn","NumPy, Power BI, Python","Scikit-learn, NodeJS",2,0
+C233,J012,"FastAPI, Node.js, Machine Learning, SQL","NumPy, Power BI, Python","Scikit-learn, NodeJS",6,0
+C187,J013,"NodeJS, NumPy","Scikit-learn, NumPy, Excel","NumPy, Python",3,0
+C084,J013,"Node.js, NumPy","Scikit-learn, NumPy, Excel","NumPy, Python",3,0
+C190,J013,"NumPy, NodeJS, python , Scikit-learn, Machine Learning","Scikit-learn, NumPy, Excel","NumPy, Python",0,0
+C182,J013,"FastAPI, Excel","Scikit-learn, NumPy, Excel","NumPy, Python",1,0
+C108,J013,"Power BI, NodeJS, NumPy, Python, python ","Scikit-learn, NumPy, Excel","NumPy, Python",2,0
+C137,J014,"Excel, Pandas","SQL, FastAPI, Scikit-learn","Node.js, SQL",6,0
+C037,J014,"NodeJS, FastAPI","SQL, FastAPI, Scikit-learn","Node.js, SQL",0,0
+C088,J014,"Node.js, Machine Learning","SQL, FastAPI, Scikit-learn","Node.js, SQL",4,0
+C274,J014,"FastAPI, Node.js, NumPy, python , Pandas","SQL, FastAPI, Scikit-learn","Node.js, SQL",2,0
+C126,J014,"python , FastAPI, Excel, SQL, Pandas","SQL, FastAPI, Scikit-learn","Node.js, SQL",0,0
+C084,J015,"Node.js, NumPy","Python, Scikit-learn, python ","Excel, Python",3,0
+C237,J015,"Scikit-learn, Node.js, SQL","Python, Scikit-learn, python ","Excel, Python",0,0
+C195,J015,"SQL, Power BI, NodeJS, python ","Python, Scikit-learn, python ","Excel, Python",0,0
+C139,J015,"FastAPI, Python, NumPy, Node.js","Python, Scikit-learn, python ","Excel, Python",0,0
+C286,J015,"Pandas, Excel","Python, Scikit-learn, python ","Excel, Python",6,0
+C113,J016,"Excel, Pandas","Node.js, SQL, NumPy","NumPy, Excel",1,0
+C167,J016,"python , Pandas, Machine Learning","Node.js, SQL, NumPy","NumPy, Excel",4,0
+C029,J016,"Scikit-learn, FastAPI","Node.js, SQL, NumPy","NumPy, Excel",1,0
+C118,J016,"NodeJS, python , Scikit-learn, Python, SQL","Node.js, SQL, NumPy","NumPy, Excel",0,0
+C017,J016,"FastAPI, NodeJS, python ","Node.js, SQL, NumPy","NumPy, Excel",0,0
+C162,J017,"Node.js, Scikit-learn, Machine Learning","Scikit-learn, NodeJS, Python","NumPy, SQL",2,0
+C206,J017,"Python, SQL","Scikit-learn, NodeJS, Python","NumPy, SQL",0,0
+C138,J017,"NodeJS, NumPy, python , Python","Scikit-learn, NodeJS, Python","NumPy, SQL",1,0
+C034,J017,"Machine Learning, Node.js, Power BI, NodeJS, Python","Scikit-learn, NodeJS, Python","NumPy, SQL",0,0
+C109,J017,"NumPy, Excel, Pandas, Machine Learning, NodeJS","Scikit-learn, NodeJS, Python","NumPy, SQL",6,0
+C291,J018,"Power BI, Pandas, NodeJS, Excel","FastAPI, Machine Learning, NodeJS","FastAPI, Node.js",4,0
+C162,J018,"Node.js, Scikit-learn, Machine Learning","FastAPI, Machine Learning, NodeJS","FastAPI, Node.js",2,0
+C109,J018,"NumPy, Excel, Pandas, Machine Learning, NodeJS","FastAPI, Machine Learning, NodeJS","FastAPI, Node.js",6,0
+C256,J018,"NodeJS, Python, Node.js, Machine Learning, Pandas","FastAPI, Machine Learning, NodeJS","FastAPI, Node.js",0,0
+C203,J018,"SQL, NumPy","FastAPI, Machine Learning, NodeJS","FastAPI, Node.js",4,0
+C235,J019,"NodeJS, Excel, Power BI, SQL","NodeJS, FastAPI, Machine Learning","FastAPI, Machine Learning",0,0
+C074,J019,"FastAPI, Power BI, Scikit-learn, Machine Learning","NodeJS, FastAPI, Machine Learning","FastAPI, Machine Learning",0,0
+C136,J019,"Node.js, Python, Excel, FastAPI, Machine Learning","NodeJS, FastAPI, Machine Learning","FastAPI, Machine Learning",5,0
+C072,J019,"FastAPI, Python, Pandas, Scikit-learn, Excel","NodeJS, FastAPI, Machine Learning","FastAPI, Machine Learning",4,0
+C127,J019,"SQL, Pandas","NodeJS, FastAPI, Machine Learning","FastAPI, Machine Learning",2,0
+C288,J020,"Scikit-learn, NumPy, SQL","Power BI, NumPy, Pandas","Scikit-learn, NodeJS",0,0
+C276,J020,"python , NodeJS, SQL","Power BI, NumPy, Pandas","Scikit-learn, NodeJS",5,0
+C135,J020,"Pandas, Machine Learning, python , Node.js","Power BI, NumPy, Pandas","Scikit-learn, NodeJS",6,0
+C300,J020,"Python, NumPy, Pandas, NodeJS","Power BI, NumPy, Pandas","Scikit-learn, NodeJS",5,0
+C220,J020,"Machine Learning, Power BI, SQL, Excel","Power BI, NumPy, Pandas","Scikit-learn, NodeJS",0,0
+C299,J021,"Python, python , Node.js, FastAPI, NodeJS","Pandas, FastAPI, NumPy","Excel, Pandas",1,0
+C205,J021,"Node.js, NodeJS, Machine Learning, SQL, Scikit-learn","Pandas, FastAPI, NumPy","Excel, Pandas",2,0
+C186,J021,"SQL, Node.js","Pandas, FastAPI, NumPy","Excel, Pandas",6,0
+C113,J021,"Excel, Pandas","Pandas, FastAPI, NumPy","Excel, Pandas",1,0
+C071,J021,"Node.js, Power BI, NumPy","Pandas, FastAPI, NumPy","Excel, Pandas",0,0
+C261,J022,"FastAPI, NodeJS, Pandas, Python, Excel","Excel, NodeJS, Machine Learning","NodeJS, Machine Learning",2,0
+C253,J022,"NumPy, SQL, Pandas","Excel, NodeJS, Machine Learning","NodeJS, Machine Learning",4,0
+C047,J022,"Power BI, NumPy, Pandas","Excel, NodeJS, Machine Learning","NodeJS, Machine Learning",5,0
+C025,J022,"python , FastAPI, SQL, Scikit-learn, NodeJS","Excel, NodeJS, Machine Learning","NodeJS, Machine Learning",6,0
+C057,J022,"Scikit-learn, FastAPI, SQL, Node.js","Excel, NodeJS, Machine Learning","NodeJS, Machine Learning",0,0
+C079,J023,"NodeJS, Scikit-learn, FastAPI, Node.js","Pandas, NumPy, python ","Scikit-learn, Power BI",6,0
+C082,J023,"Excel, Pandas, Machine Learning, Scikit-learn","Pandas, NumPy, python ","Scikit-learn, Power BI",6,0
+C217,J023,"NumPy, Machine Learning, python , Node.js, Scikit-learn","Pandas, NumPy, python ","Scikit-learn, Power BI",1,0
+C033,J023,"NodeJS, Node.js, Excel","Pandas, NumPy, python ","Scikit-learn, Power BI",0,0
+C198,J023,"Node.js, Machine Learning","Pandas, NumPy, python ","Scikit-learn, Power BI",4,0
+C196,J024,"Node.js, python ","Node.js, Machine Learning, SQL","Pandas, Python",3,0
+C240,J024,"Pandas, NodeJS, Excel","Node.js, Machine Learning, SQL","Pandas, Python",3,0
+C271,J024,"Scikit-learn, SQL","Node.js, Machine Learning, SQL","Pandas, Python",5,0
+C129,J024,"NodeJS, python , Scikit-learn, Python, Node.js","Node.js, Machine Learning, SQL","Pandas, Python",3,0
+C284,J024,"Node.js, FastAPI, Python","Node.js, Machine Learning, SQL","Pandas, Python",0,0
+C006,J025,"Machine Learning, Pandas, SQL, Excel, NumPy","python , Machine Learning, NodeJS","Power BI, Pandas",0,0
+C059,J025,"FastAPI, Node.js, Scikit-learn, SQL","python , Machine Learning, NodeJS","Power BI, Pandas",1,0
+C275,J025,"Scikit-learn, Pandas, NodeJS","python , Machine Learning, NodeJS","Power BI, Pandas",1,0
+C137,J025,"Excel, Pandas","python , Machine Learning, NodeJS","Power BI, Pandas",6,0
+C175,J025,"SQL, Python","python , Machine Learning, NodeJS","Power BI, Pandas",0,0
+C058,J026,"Machine Learning, Python, NumPy, Excel","Excel, FastAPI, Pandas","FastAPI, Pandas",1,0
+C151,J026,"Machine Learning, Power BI","Excel, FastAPI, Pandas","FastAPI, Pandas",6,0
+C223,J026,"python , NodeJS, Power BI, Pandas, FastAPI","Excel, FastAPI, Pandas","FastAPI, Pandas",0,0
+C081,J026,"FastAPI, NodeJS, Excel, Pandas","Excel, FastAPI, Pandas","FastAPI, Pandas",5,0
+C233,J026,"FastAPI, Node.js, Machine Learning, SQL","Excel, FastAPI, Pandas","FastAPI, Pandas",6,0
+C002,J027,"NumPy, python , FastAPI","Scikit-learn, NumPy, Excel","Excel, Python",0,0
+C135,J027,"Pandas, Machine Learning, python , Node.js","Scikit-learn, NumPy, Excel","Excel, Python",6,0
+C257,J027,"Machine Learning, Excel","Scikit-learn, NumPy, Excel","Excel, Python",0,0
+C092,J027,"Pandas, python , NodeJS, Python, FastAPI","Scikit-learn, NumPy, Excel","Excel, Python",3,0
+C260,J027,"Excel, Python, NumPy, Power BI","Scikit-learn, NumPy, Excel","Excel, Python",3,0
+C055,J028,"SQL, Power BI, Pandas, NumPy","Excel, Power BI, NumPy","Python, python ",5,0
+C153,J028,"Excel, python , Node.js, Power BI","Excel, Power BI, NumPy","Python, python ",0,0
+C260,J028,"Excel, Python, NumPy, Power BI","Excel, Power BI, NumPy","Python, python ",3,0
+C102,J028,"NumPy, FastAPI, Pandas","Excel, Power BI, NumPy","Python, python ",6,0
+C079,J028,"NodeJS, Scikit-learn, FastAPI, Node.js","Excel, Power BI, NumPy","Python, python ",6,0
+C192,J029,"Scikit-learn, FastAPI, Pandas, NodeJS, Node.js","NumPy, NodeJS, python ","Power BI, SQL",0,0
+C083,J029,"SQL, Excel, Node.js","NumPy, NodeJS, python ","Power BI, SQL",0,0
+C277,J029,"Power BI, Machine Learning, python , FastAPI","NumPy, NodeJS, python ","Power BI, SQL",6,0
+C272,J029,"NodeJS, python , Scikit-learn, SQL","NumPy, NodeJS, python ","Power BI, SQL",6,0
+C001,J029,"Python, Pandas","NumPy, NodeJS, python ","Power BI, SQL",1,0
+C166,J030,"Pandas, NodeJS","SQL, Node.js, NodeJS","NodeJS, Power BI",0,0
+C251,J030,"Excel, Node.js","SQL, Node.js, NodeJS","NodeJS, Power BI",5,0
+C010,J030,"NodeJS, Power BI, Machine Learning, SQL","SQL, Node.js, NodeJS","NodeJS, Power BI",3,0
+C058,J030,"Machine Learning, Python, NumPy, Excel","SQL, Node.js, NodeJS","NodeJS, Power BI",1,0
+C186,J030,"SQL, Node.js","SQL, Node.js, NodeJS","NodeJS, Power BI",6,0
+C158,J031,"Excel, NodeJS, Pandas","Machine Learning, Pandas, Python","python , Power BI",5,0
+C123,J031,"Python, Node.js, NodeJS","Machine Learning, Pandas, Python","python , Power BI",5,0
+C030,J031,"python , Power BI","Machine Learning, Pandas, Python","python , Power BI",0,0
+C124,J031,"Excel, Pandas","Machine Learning, Pandas, Python","python , Power BI",2,0
+C291,J031,"Power BI, Pandas, NodeJS, Excel","Machine Learning, Pandas, Python","python , Power BI",4,0
+C041,J032,"Excel, Python, Scikit-learn, FastAPI","FastAPI, Python, SQL","Node.js, SQL",0,0
+C044,J032,"Power BI, Excel","FastAPI, Python, SQL","Node.js, SQL",4,0
+C249,J032,"Pandas, Excel","FastAPI, Python, SQL","Node.js, SQL",0,0
+C036,J032,"Node.js, SQL, Pandas","FastAPI, Python, SQL","Node.js, SQL",5,0
+C273,J032,"Machine Learning, Power BI, Pandas, Excel, python ","FastAPI, Python, SQL","Node.js, SQL",0,0
+C065,J033,"python , Pandas","NodeJS, SQL, Pandas","Python, NumPy",0,0
+C066,J033,"python , Scikit-learn","NodeJS, SQL, Pandas","Python, NumPy",4,0
+C244,J033,"FastAPI, SQL, Node.js, python , Excel","NodeJS, SQL, Pandas","Python, NumPy",5,0
+C282,J033,"FastAPI, Node.js, Power BI, python , SQL","NodeJS, SQL, Pandas","Python, NumPy",3,0
+C085,J033,"Python, Excel, Node.js, Scikit-learn, NumPy","NodeJS, SQL, Pandas","Python, NumPy",4,0
+C136,J034,"Node.js, Python, Excel, FastAPI, Machine Learning","Scikit-learn, python , Machine Learning","Pandas, NodeJS",5,0
+C271,J034,"Scikit-learn, SQL","Scikit-learn, python , Machine Learning","Pandas, NodeJS",5,0
+C217,J034,"NumPy, Machine Learning, python , Node.js, Scikit-learn","Scikit-learn, python , Machine Learning","Pandas, NodeJS",1,0
+C109,J034,"NumPy, Excel, Pandas, Machine Learning, NodeJS","Scikit-learn, python , Machine Learning","Pandas, NodeJS",6,0
+C277,J034,"Power BI, Machine Learning, python , FastAPI","Scikit-learn, python , Machine Learning","Pandas, NodeJS",6,0
+C103,J035,"Node.js, Scikit-learn, Pandas, Machine Learning, Excel","FastAPI, NodeJS, SQL","FastAPI, NodeJS",0,0
+C160,J035,"NodeJS, Machine Learning","FastAPI, NodeJS, SQL","FastAPI, NodeJS",2,0
+C205,J035,"Node.js, NodeJS, Machine Learning, SQL, Scikit-learn","FastAPI, NodeJS, SQL","FastAPI, NodeJS",2,0
+C192,J035,"Scikit-learn, FastAPI, Pandas, NodeJS, Node.js","FastAPI, NodeJS, SQL","FastAPI, NodeJS",0,0
+C225,J035,"Machine Learning, Pandas","FastAPI, NodeJS, SQL","FastAPI, NodeJS",0,0
+C265,J036,"Node.js, Scikit-learn","python , Machine Learning, SQL","NumPy, NodeJS",0,0
+C232,J036,"Machine Learning, Pandas, Node.js","python , Machine Learning, SQL","NumPy, NodeJS",0,0
+C062,J036,"Excel, NumPy, NodeJS, Machine Learning, Pandas","python , Machine Learning, SQL","NumPy, NodeJS",1,0
+C127,J036,"SQL, Pandas","python , Machine Learning, SQL","NumPy, NodeJS",2,0
+C116,J036,"python , Python, Scikit-learn, Pandas, NodeJS","python , Machine Learning, SQL","NumPy, NodeJS",5,0
+C033,J037,"NodeJS, Node.js, Excel","NumPy, SQL, Python","NumPy, Machine Learning",0,0
+C174,J037,"Power BI, python , NodeJS","NumPy, SQL, Python","NumPy, Machine Learning",2,0
+C011,J037,"Power BI, Pandas, python ","NumPy, SQL, Python","NumPy, Machine Learning",0,0
+C284,J037,"Node.js, FastAPI, Python","NumPy, SQL, Python","NumPy, Machine Learning",0,0
+C118,J037,"NodeJS, python , Scikit-learn, Python, SQL","NumPy, SQL, Python","NumPy, Machine Learning",0,0
+C113,J038,"Excel, Pandas","Power BI, Excel, SQL","Scikit-learn, Power BI",1,0
+C004,J038,"FastAPI, Excel","Power BI, Excel, SQL","Scikit-learn, Power BI",6,0
+C037,J038,"NodeJS, FastAPI","Power BI, Excel, SQL","Scikit-learn, Power BI",0,0
+C031,J038,"Python, Machine Learning","Power BI, Excel, SQL","Scikit-learn, Power BI",0,0
+C118,J038,"NodeJS, python , Scikit-learn, Python, SQL","Power BI, Excel, SQL","Scikit-learn, Power BI",0,0
+C035,J039,"NumPy, Machine Learning, python , Excel, FastAPI","FastAPI, Machine Learning, python ","Node.js, Power BI",1,0
+C017,J039,"FastAPI, NodeJS, python ","FastAPI, Machine Learning, python ","Node.js, Power BI",0,0
+C170,J039,"python , SQL, Excel, Node.js, Machine Learning","FastAPI, Machine Learning, python ","Node.js, Power BI",0,0
+C037,J039,"NodeJS, FastAPI","FastAPI, Machine Learning, python ","Node.js, Power BI",0,0
+C264,J039,"NumPy, NodeJS, Machine Learning, FastAPI, Pandas","FastAPI, Machine Learning, python ","Node.js, Power BI",0,0
+C122,J040,"Power BI, python , SQL, Excel","SQL, NodeJS, Machine Learning","Excel, Python",0,0
+C143,J040,"Machine Learning, FastAPI, Pandas, Python, Scikit-learn","SQL, NodeJS, Machine Learning","Excel, Python",2,0
+C249,J040,"Pandas, Excel","SQL, NodeJS, Machine Learning","Excel, Python",0,0
+C110,J040,"NumPy, FastAPI, Machine Learning, Scikit-learn, NodeJS","SQL, NodeJS, Machine Learning","Excel, Python",2,0
+C277,J040,"Power BI, Machine Learning, python , FastAPI","SQL, NodeJS, Machine Learning","Excel, Python",6,0
+C068,J041,"Python, Node.js, NumPy, FastAPI","Excel, NodeJS, Pandas","Machine Learning, Pandas",6,0
+C293,J041,"Machine Learning, Scikit-learn, SQL","Excel, NodeJS, Pandas","Machine Learning, Pandas",3,0
+C296,J041,"python , Python, Pandas","Excel, NodeJS, Pandas","Machine Learning, Pandas",4,0
+C243,J041,"Pandas, python ","Excel, NodeJS, Pandas","Machine Learning, Pandas",0,0
+C125,J041,"Power BI, Excel","Excel, NodeJS, Pandas","Machine Learning, Pandas",2,0
+C243,J042,"Pandas, python ","Scikit-learn, Python, Pandas","Power BI, Machine Learning",0,0
+C209,J042,"Pandas, Power BI","Scikit-learn, Python, Pandas","Power BI, Machine Learning",5,0
+C098,J042,"NumPy, Excel, python , Power BI, Scikit-learn","Scikit-learn, Python, Pandas","Power BI, Machine Learning",2,0
+C049,J042,"FastAPI, Pandas, SQL","Scikit-learn, Python, Pandas","Power BI, Machine Learning",3,0
+C050,J042,"Machine Learning, Pandas, SQL","Scikit-learn, Python, Pandas","Power BI, Machine Learning",5,0
+C221,J043,"Excel, SQL, Scikit-learn, Power BI","Python, Power BI, python ","NodeJS, Pandas",0,0
+C182,J043,"FastAPI, Excel","Python, Power BI, python ","NodeJS, Pandas",1,0
+C217,J043,"NumPy, Machine Learning, python , Node.js, Scikit-learn","Python, Power BI, python ","NodeJS, Pandas",1,0
+C211,J043,"Pandas, Excel, SQL","Python, Power BI, python ","NodeJS, Pandas",2,0
+C240,J043,"Pandas, NodeJS, Excel","Python, Power BI, python ","NodeJS, Pandas",3,0
+C028,J044,"Excel, NumPy","Power BI, FastAPI, Pandas","NumPy, python ",0,0
+C051,J044,"Power BI, FastAPI","Power BI, FastAPI, Pandas","NumPy, python ",2,0
+C032,J044,"Power BI, NodeJS, Excel, FastAPI","Power BI, FastAPI, Pandas","NumPy, python ",0,0
+C207,J044,"Pandas, NodeJS","Power BI, FastAPI, Pandas","NumPy, python ",4,0
+C174,J044,"Power BI, python , NodeJS","Power BI, FastAPI, Pandas","NumPy, python ",2,0
+C056,J045,"python , NumPy","Machine Learning, Scikit-learn, Excel","Excel, SQL",0,0
+C128,J045,"NodeJS, Pandas","Machine Learning, Scikit-learn, Excel","Excel, SQL",4,0
+C099,J045,"Machine Learning, FastAPI","Machine Learning, Scikit-learn, Excel","Excel, SQL",4,0
+C098,J045,"NumPy, Excel, python , Power BI, Scikit-learn","Machine Learning, Scikit-learn, Excel","Excel, SQL",2,0
+C275,J045,"Scikit-learn, Pandas, NodeJS","Machine Learning, Scikit-learn, Excel","Excel, SQL",1,0
+C230,J046,"python , Machine Learning, NumPy, FastAPI","NodeJS, Scikit-learn, Machine Learning","Node.js, FastAPI",4,0
+C072,J046,"FastAPI, Python, Pandas, Scikit-learn, Excel","NodeJS, Scikit-learn, Machine Learning","Node.js, FastAPI",4,0
+C217,J046,"NumPy, Machine Learning, python , Node.js, Scikit-learn","NodeJS, Scikit-learn, Machine Learning","Node.js, FastAPI",1,0
+C094,J046,"Python, Scikit-learn, SQL","NodeJS, Scikit-learn, Machine Learning","Node.js, FastAPI",1,0
+C143,J046,"Machine Learning, FastAPI, Pandas, Python, Scikit-learn","NodeJS, Scikit-learn, Machine Learning","Node.js, FastAPI",2,0
+C237,J047,"Scikit-learn, Node.js, SQL","Power BI, Excel, NumPy","Power BI, Scikit-learn",0,0
+C128,J047,"NodeJS, Pandas","Power BI, Excel, NumPy","Power BI, Scikit-learn",4,0
+C039,J047,"NodeJS, Excel, Node.js, Python, SQL","Power BI, Excel, NumPy","Power BI, Scikit-learn",4,0
+C227,J047,"FastAPI, SQL, Python, NodeJS, python ","Power BI, Excel, NumPy","Power BI, Scikit-learn",3,0
+C282,J047,"FastAPI, Node.js, Power BI, python , SQL","Power BI, Excel, NumPy","Power BI, Scikit-learn",3,0
+C051,J048,"Power BI, FastAPI","NodeJS, FastAPI, Machine Learning","python , Scikit-learn",2,0
+C026,J048,"FastAPI, Scikit-learn, Node.js, Excel","NodeJS, FastAPI, Machine Learning","python , Scikit-learn",6,0
+C277,J048,"Power BI, Machine Learning, python , FastAPI","NodeJS, FastAPI, Machine Learning","python , Scikit-learn",6,0
+C008,J048,"python , FastAPI, Pandas, Machine Learning, Excel","NodeJS, FastAPI, Machine Learning","python , Scikit-learn",0,0
+C048,J048,"Python, NodeJS","NodeJS, FastAPI, Machine Learning","python , Scikit-learn",0,0
+C122,J049,"Power BI, python , SQL, Excel","FastAPI, NumPy, Excel","Scikit-learn, FastAPI",0,0
+C086,J049,"Machine Learning, Pandas","FastAPI, NumPy, Excel","Scikit-learn, FastAPI",4,0
+C209,J049,"Pandas, Power BI","FastAPI, NumPy, Excel","Scikit-learn, FastAPI",5,0
+C249,J049,"Pandas, Excel","FastAPI, NumPy, Excel","Scikit-learn, FastAPI",0,0
+C247,J049,"python , Power BI, Machine Learning, SQL","FastAPI, NumPy, Excel","Scikit-learn, FastAPI",0,0
+C110,J050,"NumPy, FastAPI, Machine Learning, Scikit-learn, NodeJS","Machine Learning, FastAPI, NodeJS","python , Power BI",2,0
+C206,J050,"Python, SQL","Machine Learning, FastAPI, NodeJS","python , Power BI",0,0
+C031,J050,"Python, Machine Learning","Machine Learning, FastAPI, NodeJS","python , Power BI",0,0
+C085,J050,"Python, Excel, Node.js, Scikit-learn, NumPy","Machine Learning, FastAPI, NodeJS","python , Power BI",4,0
+C195,J050,"SQL, Power BI, NodeJS, python ","Machine Learning, FastAPI, NodeJS","python , Power BI",0,0
+C002,J051,"NumPy, python , FastAPI","Scikit-learn, NodeJS, python ","FastAPI, NodeJS",0,0
+C200,J051,"Power BI, NodeJS, Excel","Scikit-learn, NodeJS, python ","FastAPI, NodeJS",0,0
+C136,J051,"Node.js, Python, Excel, FastAPI, Machine Learning","Scikit-learn, NodeJS, python ","FastAPI, NodeJS",5,0
+C233,J051,"FastAPI, Node.js, Machine Learning, SQL","Scikit-learn, NodeJS, python ","FastAPI, NodeJS",6,0
+C147,J051,"NodeJS, Python, SQL","Scikit-learn, NodeJS, python ","FastAPI, NodeJS",6,0
+C217,J052,"NumPy, Machine Learning, python , Node.js, Scikit-learn","SQL, FastAPI, Node.js","NodeJS, Scikit-learn",1,0
+C285,J052,"SQL, NumPy, Machine Learning, Excel","SQL, FastAPI, Node.js","NodeJS, Scikit-learn",3,0
+C250,J052,"Pandas, Excel","SQL, FastAPI, Node.js","NodeJS, Scikit-learn",2,0
+C080,J052,"NumPy, NodeJS, Power BI","SQL, FastAPI, Node.js","NodeJS, Scikit-learn",2,0
+C098,J052,"NumPy, Excel, python , Power BI, Scikit-learn","SQL, FastAPI, Node.js","NodeJS, Scikit-learn",2,0
+C152,J053,"Power BI, NodeJS, FastAPI, Python","NodeJS, Power BI, Pandas","NumPy, Python",0,0
+C112,J053,"Excel, NodeJS, Pandas","NodeJS, Power BI, Pandas","NumPy, Python",6,0
+C030,J053,"python , Power BI","NodeJS, Power BI, Pandas","NumPy, Python",0,0
+C297,J053,"SQL, Machine Learning, Scikit-learn","NodeJS, Power BI, Pandas","NumPy, Python",3,0
+C278,J053,"SQL, Power BI, NumPy, Machine Learning","NodeJS, Power BI, Pandas","NumPy, Python",6,0
+C032,J054,"Power BI, NodeJS, Excel, FastAPI","Python, Excel, Scikit-learn","python , Python",0,0
+C161,J054,"NodeJS, Pandas, Excel, Node.js","Python, Excel, Scikit-learn","python , Python",5,0
+C030,J054,"python , Power BI","Python, Excel, Scikit-learn","python , Python",0,0
+C026,J054,"FastAPI, Scikit-learn, Node.js, Excel","Python, Excel, Scikit-learn","python , Python",6,0
+C300,J054,"Python, NumPy, Pandas, NodeJS","Python, Excel, Scikit-learn","python , Python",5,0
+C245,J055,"Node.js, Python","NumPy, python , FastAPI","Python, python ",4,0
+C258,J055,"Python, Machine Learning, FastAPI","NumPy, python , FastAPI","Python, python ",3,0
+C272,J055,"NodeJS, python , Scikit-learn, SQL","NumPy, python , FastAPI","Python, python ",6,0
+C081,J055,"FastAPI, NodeJS, Excel, Pandas","NumPy, python , FastAPI","Python, python ",5,0
+C030,J055,"python , Power BI","NumPy, python , FastAPI","Python, python ",0,0
+C261,J056,"FastAPI, NodeJS, Pandas, Python, Excel","Pandas, Node.js, SQL","SQL, Power BI",2,0
+C042,J056,"Python, Scikit-learn","Pandas, Node.js, SQL","SQL, Power BI",5,0
+C096,J056,"Scikit-learn, NumPy, python ","Pandas, Node.js, SQL","SQL, Power BI",0,0
+C036,J056,"Node.js, SQL, Pandas","Pandas, Node.js, SQL","SQL, Power BI",5,0
+C035,J056,"NumPy, Machine Learning, python , Excel, FastAPI","Pandas, Node.js, SQL","SQL, Power BI",1,0
+C121,J057,"Pandas, Scikit-learn, Power BI, Python, python ","Machine Learning, Node.js, NodeJS","Node.js, NumPy",1,0
+C207,J057,"Pandas, NodeJS","Machine Learning, Node.js, NodeJS","Node.js, NumPy",4,0
+C062,J057,"Excel, NumPy, NodeJS, Machine Learning, Pandas","Machine Learning, Node.js, NodeJS","Node.js, NumPy",1,0
+C292,J057,"python , Python, SQL, NodeJS, Node.js","Machine Learning, Node.js, NodeJS","Node.js, NumPy",5,0
+C127,J057,"SQL, Pandas","Machine Learning, Node.js, NodeJS","Node.js, NumPy",2,0
+C297,J058,"SQL, Machine Learning, Scikit-learn","Power BI, FastAPI, SQL","Power BI, Machine Learning",3,0
+C021,J058,"FastAPI, SQL, NumPy, python ","Power BI, FastAPI, SQL","Power BI, Machine Learning",2,0
+C042,J058,"Python, Scikit-learn","Power BI, FastAPI, SQL","Power BI, Machine Learning",5,0
+C215,J058,"Scikit-learn, Node.js, NumPy, Power BI","Power BI, FastAPI, SQL","Power BI, Machine Learning",4,0
+C299,J058,"Python, python , Node.js, FastAPI, NodeJS","Power BI, FastAPI, SQL","Power BI, Machine Learning",1,0
+C290,J059,"Scikit-learn, Node.js, NumPy","FastAPI, Node.js, NumPy","SQL, Excel",0,0
+C268,J059,"Power BI, Python, python , Node.js","FastAPI, Node.js, NumPy","SQL, Excel",3,0
+C162,J059,"Node.js, Scikit-learn, Machine Learning","FastAPI, Node.js, NumPy","SQL, Excel",2,0
+C134,J059,"NumPy, NodeJS, Pandas, Node.js, Python","FastAPI, Node.js, NumPy","SQL, Excel",5,0
+C105,J059,"SQL, NodeJS, Excel, Machine Learning","FastAPI, Node.js, NumPy","SQL, Excel",2,0
+C161,J060,"NodeJS, Pandas, Excel, Node.js","Pandas, NodeJS, FastAPI","Node.js, FastAPI",5,0
+C123,J060,"Python, Node.js, NodeJS","Pandas, NodeJS, FastAPI","Node.js, FastAPI",5,0
+C136,J060,"Node.js, Python, Excel, FastAPI, Machine Learning","Pandas, NodeJS, FastAPI","Node.js, FastAPI",5,0
+C203,J060,"SQL, NumPy","Pandas, NodeJS, FastAPI","Node.js, FastAPI",4,0
+C068,J060,"Python, Node.js, NumPy, FastAPI","Pandas, NodeJS, FastAPI","Node.js, FastAPI",6,0
